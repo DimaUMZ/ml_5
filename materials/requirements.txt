@@ -1,0 +1,12 @@
+# ML5 Decision Trees and Ensembles — dependencies
+# Install: pip install -r requirements.txt
+
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+lightgbm
+catboost
+xgboost
